@@ -1,7 +1,6 @@
-= FlickrFS Design Decisions =
-The following are some design decisions that I have made and the reasoning behind them.
+The following are some design decisions that I have made concerning FlickrFS and the reasoning behind them.
 
-== Creating Photosets ==
+= Creating Photosets =
 In Flickr, a user must create a new photoset AND add a photo to the photoset before it can be saved. This means that a user cannot create an empty photoset. [http://linux.die.net/man/2/mkdir Mkdir] tries to create an empty directory (or photoset in our case) which cannot happen.
 
 Solutions:
