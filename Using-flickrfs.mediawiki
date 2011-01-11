@@ -1,11 +1,11 @@
-= Mounting to a Directory =
+=Mounting to a Directory=
 <pre>
 $ FlickrFS directory/
 </pre>
 
 Note: the user needs the correct privileges to mount to the directory.
 
-= Unmounting a FlickrFS directory =
+=Unmounting a FlickrFS directory=
 <pre>
 $ fusermount -u directory/
 </pre>
