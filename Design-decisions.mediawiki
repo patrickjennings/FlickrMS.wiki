@@ -11,3 +11,9 @@ Solutions:
 
 = Deleting a Photoset =
 Should removing a photoset directory delete the photos or just remove them from the photoset?
+
+Soutions:
+* Delete the photo from the flickr account.
+** Social expectation - a user might expect that this is the correct action since most file systems adhere to deleting a file completely.
+* Delete photo from photoset.
+** Similar to how things work in the Flickr website. 
