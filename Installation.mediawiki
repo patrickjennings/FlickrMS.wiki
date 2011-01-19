@@ -1,14 +1,16 @@
 = Dependencies =
-The file system uses two libraries in order to function properly.
-* FUSE Library
-* Flickcurl Library >= 1.20
+
+* [http://fuse.sourceforge.net/ FUSE Library]
+* [http://librdf.org/flickcurl/ Flickcurl Library >= 1.20]
 
 = Installation =
+
 $ make
 
 The FlickrFS binary may be compiled easily with the make command. The user may add the directory to their PATH environment variable in order to execute the application in any working directory.
 
 = Configuration =
+
 The Flickcurl library must be configured in order for the file system application to properly function. First, the user must place a configuration file with the following details:
 
 <pre>
