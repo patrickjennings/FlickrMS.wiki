@@ -28,7 +28,7 @@ api_key=2e66493ec959256a79e4e5a3da7df729
 secret=c1b99d47790391c3
 </pre>
 
-Then the user must go to the following webpage:
+Next, the user must go to the following webpage:
 
 http://www.flickr.com/services/auth/?mobile=1&api_key=2e66493ec959256a79e4e5a3da7df729&perms=delete&api_sig=6417abca6880d676c010600e8c65a045
 
@@ -36,7 +36,7 @@ and select:
 
 <pre>[OK, I'LL AUTHORIZE IT]</pre>
 
-This will allow the user the ability to link their Flickr account with FlickrFS. The user will be given a 9-digit ''FROB'' that can be fed into the Flickcurl API in order link the user's account to the interface. To do this, execute:
+The user will be given a 9-digit ''FROB'' that can be fed into the Flickcurl API in order to link the user's account to the interface. To do this, execute:
 
 <pre>
 $ flickcurl -a 123-456-789 # Change to the 9-digit FROB given
