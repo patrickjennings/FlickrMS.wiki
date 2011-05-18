@@ -6,8 +6,10 @@
 
 = Installation =
 
+<pre>
 $ cd FlickrFS/src/
 $ make
+</pre>
 
 The FlickrFS binary may be created by using the Makefile located in the src directory. The user may add the directory to their PATH environment variable or copy the binary to any directory already located in PATH (such as /usr/bin, or /usr/local/bin, etc.) in order to execute the application in any working directory.
 
