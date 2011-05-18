@@ -38,7 +38,9 @@ and select:
 
 This will allow the user the ability to link their Flickr account with FlickrFS. The user will be given a 9-digit ''FROB'' that can be fed into the Flickcurl API in order link the user's account to the interface. To do this, execute:
 
+<pre>
 $ flickcurl -a 123-456-789 # Change to the 9-digit FROB given
+</pre>
 
 where 123-456-789 is the 9-digit ''FROB'' given to the user above. This will finish the linking of the user's account with the flickcurl API and library and the user should then see the following format in their configuration file:
 
