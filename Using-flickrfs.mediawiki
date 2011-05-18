@@ -1,6 +1,8 @@
+Once properly configured, the user can mount their Flickr account onto any empty directory and will be able to view and modify their photos and photosets as if they were local copies.
+
 =Mounting to a Directory=
 <pre>
-$ FlickrFS directory/
+$ flickrfs directory/
 </pre>
 
 Note: the user needs the correct privileges to mount to the directory.
@@ -10,4 +12,4 @@ Note: the user needs the correct privileges to mount to the directory.
 $ fusermount -u directory/
 </pre>
 
-Note: Do not "rm -rf directory/" or you will delete your entire Flickr content. You have been warned.
+Note: Do not "rm -rf directory/" or you will delete your entire Flickr content.
