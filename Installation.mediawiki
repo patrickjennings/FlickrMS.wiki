@@ -42,23 +42,27 @@ This will allow the user the ability to link their Flickr account with FlickrFS.
 $ flickcurl -a 123-456-789 # Change to the 9-digit FROB given
 </pre>
 
-where 123-456-789 is the 9-digit ''FROB'' given to the user above. This will finish the linking of the user's account with the flickcurl API and library and the user should then see the following format in their configuration file:
+where 123-456-789 is the 9-digit ''FROB'' given to the user above. This will conclude the linking of the user's Flickr account with the installed Flickcurl API and library. The user should then see the following in their configuration file:
 
 <pre>
 $ cat ~/.flickcurl.conf
+</pre>
+<pre>
 [flickr]
 auth_token=-------
 api_key=2e66493ec959256a79e4e5a3da7df729
 secret=c1b99d47790391c3
 </pre>
 
-The user may test the flickcurl API by executing:
+The user may test the Flickcurl API by executing:
 
+<pre>
 $ flickcurl photos.getInfo 1234567
+</pre>
 
 <pre>
 flickcurl: Found photo with URI http://www.flickr.com/photos/yogi/1234567/ ID 1234567 and 1 tags
 ...
 </pre>
 
-This concludes the configuration of the Flickcurl library. FlickrFS is now read to use!
+This concludes the installation of FlickrFS and the configuration of the Flickcurl library. FlickrFS is now read to use!
