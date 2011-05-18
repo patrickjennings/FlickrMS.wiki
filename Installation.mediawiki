@@ -16,10 +16,13 @@ The FlickrFS binary may be created by using the Makefile located in the src dire
 
 = Configuration =
 
-The Flickcurl library must be configured in order for the file system application to properly function. First, the user must place a configuration file with the following details:
+The Flickcurl library must be configured in order for the file system application to properly function. First, the user must create a configuration file in their home directory with the following details:
 
 <pre>
 $ nano ~/.flickcurl.conf
+</pre>
+<pre>
+Copy the following three lines into ~/.flickcurl.conf:
 [flickr]
 api_key=2e66493ec959256a79e4e5a3da7df729
 secret=c1b99d47790391c3
@@ -33,9 +36,9 @@ and select:
 
 <pre>[OK, I'LL AUTHORIZE IT]</pre>
 
-This will allow the user the ability to link their Flickr account with FlickrFS. The user will be given a 9-digit ''FROB'' that can be fed into the flickcurl api to link the user's account to the interface. Finally, execute:
+This will allow the user the ability to link their Flickr account with FlickrFS. The user will be given a 9-digit ''FROB'' that can be fed into the Flickcurl API in order link the user's account to the interface. To do this, execute:
 
-$ flickcurl -a 123-456-789
+$ flickcurl -a 123-456-789 # Change to the 9-digit FROB given
 
 where 123-456-789 is the 9-digit ''FROB'' given to the user above. This will finish the linking of the user's account with the flickcurl API and library and the user should then see the following format in their configuration file:
 
