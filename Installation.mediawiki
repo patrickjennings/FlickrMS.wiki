@@ -9,6 +9,7 @@
 <pre>
 $ cd FlickrFS/src/
 $ make
+$ sudo cp flickrfs /usr/local/bin/
 </pre>
 
 The FlickrFS binary may be created by using the Makefile located in the src directory. The user may add the directory to their PATH environment variable or copy the binary to any directory already located in PATH (such as /usr/bin, or /usr/local/bin, etc.) in order to execute the application in any working directory.
@@ -55,4 +56,4 @@ flickcurl: Found photo with URI http://www.flickr.com/photos/yogi/1234567/ ID 12
 ...
 </pre>
 
-This concludes the configuration of the Flickcurl library.
+This concludes the configuration of the Flickcurl library. FlickrFS is now read to use!
