@@ -19,6 +19,16 @@ $ make
 $ sudo make install
 </pre>
 
+= Configuration (The NEW Way) =
+
+<pre>
+$ flickrms Pictures
+</pre>
+
+Pass the directory you would like to use as your flickr directory. The application will ask you to go to: http://www.flickr.com/services/auth/?mobile=1&api_key=2e66493ec959256a79e4e5a3da7df729&perms=delete&api_sig=6417abca6880d676c010600e8c65a045
+
+Follow the instructions and copy your 9-digit FOB into the application. The filesystem will now be configured!
+
 = Configuration (The Old Way) =
 
 The Flickcurl library must be configured in order for the file system application to properly function. First, the user must create a configuration file in their home directory with the following details:
@@ -41,13 +51,13 @@ and select:
 
 <pre>[OK, I'LL AUTHORIZE IT]</pre>
 
-The user will be given a 9-digit ''FROB'' that can be fed into the Flickcurl API in order to link the user's account to the interface. To do this, execute:
+The user will be given a 9-digit ''FOB'' that can be fed into the Flickcurl API in order to link the user's account to the interface. To do this, execute:
 
 <pre>
-$ flickcurl -a 123-456-789 # Change to the 9-digit FROB given
+$ flickcurl -a 123-456-789 # Change to the 9-digit FOB given
 </pre>
 
-where 123-456-789 is the 9-digit ''FROB'' given to the user above. This will conclude the linking of the user's Flickr account with the installed Flickcurl API and library. The user should then see the following in their configuration file:
+where 123-456-789 is the 9-digit ''FOB'' given to the user above. This will conclude the linking of the user's Flickr account with the installed Flickcurl API and library. The user should then see the following in their configuration file:
 
 <pre>
 $ cat ~/.flickcurl.conf
