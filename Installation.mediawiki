@@ -1,20 +1,25 @@
 = Dependencies =
 
 * [http://fuse.sourceforge.net/ FUSE Library]
-* [http://librdf.org/flickcurl/ Flickcurl Library >= 1.20]
+* [http://librdf.org/flickcurl/ Flickcurl Library >= 1.20 but < 1.23]
 * [http://curl.haxx.se/libcurl/ libcurl]
+* pkg-config
+* glib2
+
+On Ubuntu, you can install all dependencies with the following command.
+<pre>
+sudo apt-get install git libflickcurl-dev pkg-config libfuse-dev gcc libglib2.0-dev
+</pre>
 
 = Installation =
 
 <pre>
-$ cd FlickrFS/src/
+$ cd FlickrFS/
 $ make
-$ sudo cp flickrfs /usr/local/bin/
+$ sudo make install
 </pre>
 
-The FlickrFS binary may be created by using the Makefile located in the src directory. The user may add the directory to their PATH environment variable or copy the binary to any directory already located in PATH (such as /usr/bin, or /usr/local/bin, etc.) in order to execute the application in any working directory.
-
-= Configuration =
+= Configuration (The Old Way) =
 
 The Flickcurl library must be configured in order for the file system application to properly function. First, the user must create a configuration file in their home directory with the following details:
 
