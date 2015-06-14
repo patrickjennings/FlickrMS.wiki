@@ -5,11 +5,13 @@ Once properly configured, the user can mount their Flickr account onto any empty
 $ flickrfs directory/
 </pre>
 
-Note: the user needs the correct privileges to mount to the directory.
-
 =Unmounting a FlickrFS directory=
 <pre>
 $ fusermount -u directory/
 </pre>
 
-Note: Do not "rm -rf directory/" or you will delete your entire Flickr content.
+=Options=
+<pre>
+-d Debug mode. Runs the filesystem without forking the thread and prints debug information about the filesystem.
+-s Single threaded mode
+</pre>
