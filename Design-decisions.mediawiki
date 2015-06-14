@@ -9,6 +9,8 @@ Solutions:
 * Create empty photosets in the file system and sync with Flickr only when photoset is not empty.
 ** Complex coding. Need to add empty photoset logic to the caching system and add conditionals in rmdir (when deleting the last photo of a photoset) and mkdir (to create the empty photosets).
 
+The solution I have come up with is to create temporary placeholders for the photosets until a photo is added to the photoset. Then create the photoset after the photo has been created. This means any empty photosets will be lost when the application is exited and restarted.
+
 = Deleting a Photoset =
 Should removing a photoset directory delete the photos or just remove them from the photoset?
 
@@ -16,4 +18,6 @@ Soutions:
 * Delete the photo from the flickr account.
 ** Social expectation - a user might expect that this is the correct action since most file systems adhere to deleting a file completely.
 * Delete photo from photoset.
-** Similar to how things work in the Flickr website. 
+** Similar to how things work in the Flickr website.
+
+Delete functionality is not implemented yet. I am still contemplating this one.
