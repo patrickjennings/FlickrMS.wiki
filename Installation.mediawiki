@@ -19,65 +19,15 @@ $ make
 $ sudo make install
 </pre>
 
-= Configuration (The NEW Way) =
+= Configuration =
 
 <pre>
-$ flickrms Pictures
+$ flickrms ~/flickr/
 </pre>
 
-Pass the directory you would like to use as your flickr directory. The application will ask you to go to: http://www.flickr.com/services/auth/?mobile=1&api_key=2e66493ec959256a79e4e5a3da7df729&perms=delete&api_sig=6417abca6880d676c010600e8c65a045
+Pass the directory you would like to use as your flickr directory. The application will ask you to go to the authorization page. This page will ask you to authorize use of your account with the flickrms public API key.
 
 Follow the instructions and copy your 9-digit FOB into the application. The filesystem will now be configured!
 
-= Configuration (The Old Way) =
-
-The Flickcurl library must be configured in order for the file system application to properly function. First, the user must create a configuration file in their home directory with the following details:
-
-<pre>
-$ nano ~/.flickcurl.conf
-</pre>
-<pre>
-Copy the following three lines into ~/.flickcurl.conf:
-[flickr]
-api_key=2e66493ec959256a79e4e5a3da7df729
-secret=c1b99d47790391c3
-</pre>
-
-Next, the user must go to the following webpage:
-
-http://www.flickr.com/services/auth/?mobile=1&api_key=2e66493ec959256a79e4e5a3da7df729&perms=delete&api_sig=6417abca6880d676c010600e8c65a045
-
-and select:
-
-<pre>[OK, I'LL AUTHORIZE IT]</pre>
-
-The user will be given a 9-digit ''FOB'' that can be fed into the Flickcurl API in order to link the user's account to the interface. To do this, execute:
-
-<pre>
-$ flickcurl -a 123-456-789 # Change to the 9-digit FOB given
-</pre>
-
-where 123-456-789 is the 9-digit ''FOB'' given to the user above. This will conclude the linking of the user's Flickr account with the installed Flickcurl API and library. The user should then see the following in their configuration file:
-
-<pre>
-$ cat ~/.flickcurl.conf
-</pre>
-<pre>
-[flickr]
-auth_token=-------
-api_key=2e66493ec959256a79e4e5a3da7df729
-secret=c1b99d47790391c3
-</pre>
-
-The user may test the Flickcurl API by executing:
-
-<pre>
-$ flickcurl photos.getInfo 1234567
-</pre>
-
-<pre>
-flickcurl: Found photo with URI http://www.flickr.com/photos/yogi/1234567/ ID 1234567 and 1 tags
-...
-</pre>
 
 This concludes the installation of FlickrFS and the configuration of the Flickcurl library. FlickrFS is now read to use!
