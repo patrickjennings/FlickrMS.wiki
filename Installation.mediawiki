@@ -21,7 +21,7 @@ $ sudo make install
 
 <pre>
 $ git clone https://github.com/patrickjennings/FlickrMS.git
-$ cd FlickrFS/
+$ cd FlickrMS/
 $ make
 $ sudo make install
 </pre>
