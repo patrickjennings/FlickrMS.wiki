@@ -6,14 +6,9 @@
 * pkg-config
 * glib2
 
-On Ubuntu, you can install all dependencies with the following commands.
+On Ubuntu, you can install all dependencies with the following command.
 <pre>
-$ sudo apt-get install git pkg-config libfuse-dev gcc libglib2.0-dev automake libtool gtk-doc-tools
-$ git clone https://github.com/dajobe/flickcurl.git
-$ cd flickcurl
-$ ./autogen.sh
-$ make
-$ sudo make install
+sudo apt-get install git libflickcurl-dev libflickcurl0 flickcurl-utils pkg-config libfuse-dev gcc libglib2.0-dev
 </pre>
 
 = Installation =
