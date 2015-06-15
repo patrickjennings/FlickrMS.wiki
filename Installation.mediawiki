@@ -19,6 +19,7 @@ $ sudo make install
 = Installation =
 
 <pre>
+$ git clone https://github.com/patrickjennings/FlickrMS.git
 $ cd FlickrFS/
 $ make
 $ sudo make install
