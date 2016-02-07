@@ -5,11 +5,12 @@
 * [http://curl.haxx.se/libcurl/ libcurl]
 * pkg-config
 * glib2
+* Imagemagick
 
 On Ubuntu, you can install all dependencies with the following commands.
 <pre>
-$ sudo apt-get install git pkg-config libfuse-dev gcc libglib2.0-dev automake libtool gtk-doc-tools
-$ sudo apt-get build-dep libflickcurl-dev
+$ sudo apt-get install git pkg-config libfuse-dev gcc libglib2.0-dev automake libtool gtk-doc-tools libmagickwand-dev
+$ sudo apt-get build-dep libflickcurl-dev 
 $ git clone https://github.com/dajobe/flickcurl.git
 $ cd flickcurl
 $ ./autogen.sh
