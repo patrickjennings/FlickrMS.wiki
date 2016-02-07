@@ -5,9 +5,9 @@
 * [http://curl.haxx.se/libcurl/ libcurl]
 * pkg-config
 * glib2
-* Imagemagick
+* [http://www.imagemagick.org/script/magick-wand.php Imagemagick]
 
-On Ubuntu, you can install all dependencies with the following commands.
+Ubuntu
 <pre>
 $ sudo apt-get install git pkg-config libfuse-dev gcc libglib2.0-dev automake libtool gtk-doc-tools libmagickwand-dev
 $ sudo apt-get build-dep libflickcurl-dev 
@@ -16,6 +16,11 @@ $ cd flickcurl
 $ ./autogen.sh
 $ make
 $ sudo make install
+</pre>
+
+Arch ([https://aur.archlinux.org/packages/flickrms/ on AUR])
+<pre>
+$ yaourt -S flickrms
 </pre>
 
 = Installation =
