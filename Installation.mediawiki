@@ -10,12 +10,14 @@
 Ubuntu
 <pre>
 $ sudo apt-get install git pkg-config libfuse-dev gcc libglib2.0-dev automake libtool gtk-doc-tools libmagickwand-dev
+$ # Make sure you have a deb-src uncommented for universe in /etc/apt/sources.list
 $ sudo apt-get build-dep libflickcurl-dev 
 $ git clone https://github.com/dajobe/flickcurl.git
 $ cd flickcurl
 $ ./autogen.sh
 $ make
 $ sudo make install
+$ sudo ldconfig
 </pre>
 
 Arch ([https://aur.archlinux.org/packages/flickrms/ on AUR])
